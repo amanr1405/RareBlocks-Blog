@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.moving-img {
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  .moving-img {
+    overflow: hidden;
+  }
+}
