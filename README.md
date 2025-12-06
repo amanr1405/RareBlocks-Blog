@@ -44,7 +44,7 @@ A modern, responsive blog application built with React and Vite, featuring a dyn
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/amanr1405/RareBlocks-Blog
 cd blog
 ```
 
